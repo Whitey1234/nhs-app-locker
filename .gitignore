@@ -5,9 +5,8 @@ settings.backup
 qa-*.json
 result.txt
 *.log
-.env
-.env.*
 dist/
 release/
 *.exe
 *.zip
+config.bat
