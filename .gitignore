@@ -1,0 +1,13 @@
+node_modules/
+settings.json
+settings.json.tmp
+settings.backup
+qa-*.json
+result.txt
+*.log
+.env
+.env.*
+dist/
+release/
+*.exe
+*.zip

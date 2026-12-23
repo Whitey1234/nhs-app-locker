@@ -1,0 +1,1 @@
+{"name":"nhs-app-locker","productName":"NHS App Locker","version":"1.0.0","private":true,"main":"main.js","scripts":{"start":"electron ."},"devDependencies":{"electron":"45.7.0"},"dependencies":{"koffi":"3.5.0"}}
